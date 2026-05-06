@@ -1,0 +1,37 @@
+# commit.show
+
+> Audit any vibe-coded project from your terminal, GitHub Actions, or your browser.
+
+[commit.show](https://commit.show) scores AI-assisted projects (Claude Code, Cursor, Windsurf, Lovable, etc.) on three pillars — production maturity, scout forecast, and community signal — and surfaces the top concerns alongside the strengths. Same engine, three surfaces:
+
+| Surface | What it does | Install |
+|---|---|---|
+| **Web** | Open `commit.show`, paste a GitHub URL, get a full audit report | nothing |
+| **CLI** | Run audits locally; agent-friendly `--json` output for Claude Code, Cursor, etc. | `npx commitshow@latest audit` |
+| **GitHub Action** | Posts the score as a sticky comment on every pull request | `uses: commitshow/audit-action@v1` |
+
+## Repositories
+
+- [**commitshow**](https://github.com/commitshow/commitshow) — main app and audit engine. Public source.
+- [**cli**](https://github.com/commitshow/cli) — `commitshow` on npm. Wraps the audit API and the marketplace installer.
+- [**audit-action**](https://github.com/commitshow/audit-action) — GitHub Action published on the Marketplace as `commit.show audit`.
+- [**template-saas-starter**](https://github.com/commitshow/template-saas-starter) — minimal repo template with `audit-action` pre-wired; fork to start a new project with audits running on day one.
+
+## What "vibe coding" means here
+
+Building software primarily through AI assistants — describing intent in natural language, letting the agent write the patches, iterating on the result. The audit engine is calibrated for this workflow: it weighs `CLAUDE.md` depth, `.cursorrules` quality, prompt-pack reuse, and production maturity equally with traditional signals like test coverage and Lighthouse scores.
+
+## Status
+
+V1 launching with three audit surfaces (web, CLI, Action) and a small Library of installable skills (`commitshow install <slug>`). The `supabase-resend-auth` skill is the first imperative pack — installable into any project that wants Resend wired in as the Supabase Auth email sender. More to follow.
+
+## Links
+
+- [commit.show](https://commit.show) — site
+- [/audit](https://commit.show/audit) — full scoring rubric, open source
+- [/library](https://commit.show/library) — installable skills + cursor rules
+- [@commitshow on X](https://x.com/commitshow) — release notes and weekly highlights
+
+---
+
+MIT licensed where applicable. Contributions welcome on each repo's issues page.
