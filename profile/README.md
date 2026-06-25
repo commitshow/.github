@@ -14,8 +14,9 @@
 
 ## Repositories
 
-- [**commitshow**](https://github.com/commitshow/commitshow) — main app and audit engine. Public source.
-- [**cli**](https://github.com/commitshow/cli) — `commitshow` on npm. Wraps the audit API and the marketplace installer.
+The open-source engine lives in these public repos; the hosted product **[legit.show](https://legit.show)** keeps its application source private.
+
+- [**cli**](https://github.com/commitshow/cli) — `commitshow` on npm. Audit any repo from your terminal; wraps the audit API and the marketplace installer.
 - [**audit-action**](https://github.com/commitshow/audit-action) — GitHub Action published on the Marketplace as `commit.show audit`.
 - [**template-saas-starter**](https://github.com/commitshow/template-saas-starter) — minimal repo template with `audit-action` pre-wired; fork to start a new project with audits running on day one.
 
