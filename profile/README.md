@@ -2,6 +2,8 @@
 
 > Audit any vibe-coded project from your terminal, GitHub Actions, or your browser.
 
+**[legit.show](https://legit.show)** is the public, front-facing product — a directory of launched web apps, SaaS, AI tools and MCP servers, each with an objective **7-Frame production-readiness benchmark** measured deterministically from the public surface, plus reproducible "according to Legit.Show" data reports. **commit.show** is the open-source audit engine behind those measurements.
+
 [commit.show](https://commit.show) scores AI-assisted projects (Claude Code, Cursor, Windsurf, Lovable, etc.) on three pillars — production maturity, scout forecast, and community signal — and surfaces the top concerns alongside the strengths. Same engine, three surfaces:
 
 | Surface | What it does | Install |
@@ -27,6 +29,7 @@ V1 launching with three audit surfaces (web, CLI, Action) and a small Library of
 
 ## Links
 
+- [legit.show](https://legit.show) — the public directory + 7-Frame production-readiness benchmark (front-facing product)
 - [commit.show](https://commit.show) — site
 - [/audit](https://commit.show/audit) — full scoring rubric, open source
 - [/library](https://commit.show/library) — installable skills + cursor rules
