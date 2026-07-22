@@ -34,7 +34,7 @@ V1 launching with three audit surfaces (web, CLI, Action) and a small Library of
 - [commit.show](https://commit.show) — site
 - [/audit](https://commit.show/audit) — full scoring rubric, open source
 - [/library](https://commit.show/library) — installable skills + cursor rules
-- [@commitshow on X](https://x.com/commitshow) — release notes and weekly highlights
+- [@Legit_Show on X](https://x.com/Legit_Show) — release notes and weekly highlights
 
 ---
 
