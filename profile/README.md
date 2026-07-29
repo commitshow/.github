@@ -1,6 +1,7 @@
-# commit.show
+# LegitShow
 
-> Audit any vibe-coded project from your terminal, GitHub Actions, or your browser.
+> Every launched service, tested. A directory of launched software, each carrying an
+> objective production-readiness benchmark measured from the public surface.
 
 **[legit.show](https://legit.show)** is the public, front-facing product — a directory of launched web apps, SaaS, AI tools and MCP servers, each with an objective **7-Frame production-readiness benchmark** measured deterministically from the public surface, plus reproducible "according to Legit.Show" data reports. **commit.show** is the open-source audit engine behind those measurements.
 
@@ -8,7 +9,7 @@
 
 | Surface | What it does | Install |
 |---|---|---|
-| **Web** | Open `commit.show`, paste a GitHub URL, get a full audit report | nothing |
+| **Web** | Open [legit.show](https://legit.show) — browse the tested directory, or paste a URL to audit one | nothing |
 | **CLI** | Run audits locally; agent-friendly `--json` output for Claude Code, Cursor, etc. | `npx commitshow@latest audit` |
 | **GitHub Action** | Posts the score as a sticky comment on every pull request | `uses: commitshow/audit-action@v1` |
 
